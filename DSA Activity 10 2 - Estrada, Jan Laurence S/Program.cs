@@ -37,7 +37,7 @@ namespace dsa101
                 Console.WriteLine("========================");
 
                 HashSet<string> hSetN6 = new HashSet<string>(names1);
-                HashSet<string> hSetN7 = new HashSet<string>(names1);
+                HashSet<string> hSetN7 = new HashSet<string>(Names2);
 
                 hSetN6.IntersectWith(hSetN7);
                 Console.Write("INTERSECTION{");
@@ -51,7 +51,7 @@ namespace dsa101
                 Console.WriteLine("========================");
 
                 HashSet<string> hSetN8 = new HashSet<string>(names1);
-                HashSet<string> hSetN9 = new HashSet<string>(names1);
+                HashSet<string> hSetN9 = new HashSet<string>(Names2);
 
                 hSetN8.ExceptWith(hSetN9);
                 Console.Write("DIFFERENCE{");
@@ -64,7 +64,7 @@ namespace dsa101
                 Console.WriteLine("========================");
 
                 HashSet<string> hSetN10 = new HashSet<string>(names1);
-                HashSet<string> hSetN11 = new HashSet<string>(names1);
+                HashSet<string> hSetN11 = new HashSet<string>(Names2);
 
                 hSetN10.SymmetricExceptWith(hSetN11);
                 Console.Write("SYMMETRIC DIFFERENCE{");
