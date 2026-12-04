@@ -14,13 +14,15 @@ namespace dsa101
                 Console.WriteLine("Data in First HashSet");
                 foreach (var n in hSetN1)
                 {Console.WriteLine(n); }
-                Console.WriteLine("_____________________");
+                Console.WriteLine("========================");
+                Console.ReadKey();
 
                 HashSet<string> hSetN2 = new HashSet<string>(Names2);
                 Console.WriteLine("Data in Second HashSet");
                 foreach (var a in hSetN2)
                 { Console.WriteLine(a);}
-                Console.WriteLine("_____________________");
+                Console.WriteLine("========================");
+                Console.ReadKey();
 
                 HashSet<string> hSetN4 = new HashSet<string>(names1);
                 HashSet<string> hSetN5 = new HashSet<string>(Names2);
@@ -35,6 +37,8 @@ namespace dsa101
 
                 Console.WriteLine("");
                 Console.WriteLine("========================");
+                Console.ReadKey();
+
 
                 HashSet<string> hSetN6 = new HashSet<string>(names1);
                 HashSet<string> hSetN7 = new HashSet<string>(Names2);
@@ -49,6 +53,7 @@ namespace dsa101
 
                 Console.WriteLine("");
                 Console.WriteLine("========================");
+                Console.ReadKey();
 
                 HashSet<string> hSetN8 = new HashSet<string>(names1);
                 HashSet<string> hSetN9 = new HashSet<string>(Names2);
@@ -62,6 +67,7 @@ namespace dsa101
                 Console.Write("}");
                 Console.WriteLine("");
                 Console.WriteLine("========================");
+                Console.ReadKey();
 
                 HashSet<string> hSetN10 = new HashSet<string>(names1);
                 HashSet<string> hSetN11 = new HashSet<string>(Names2);
@@ -76,6 +82,7 @@ namespace dsa101
 
                 Console.WriteLine("");
                 Console.WriteLine("========================");
+                Console.ReadKey();
 
                 Console.WriteLine("The number of elements in the union operation is: " + hSetN4.Count);
                 Console.WriteLine("The number of elements in the intersection operation is: " + hSetN6.Count);
